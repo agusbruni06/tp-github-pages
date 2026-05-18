@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>UltraVideo2004.exe</title>
+
+<style>
+/* ====== GLOBAL ====== */
+body{
+    margin:0;
+    font-family: Comic Sans MS, cursive;
+    background:
+        linear-gradient(45deg,#ff00ff,#00ffff,#ffff00,#ff0000);
+    background-size:400% 400%;
+    animation:bgMove 10s infinite alternate;
+    overflow-x:hidden;
+    cursor:crosshair;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    100%{background-position:100% 50%;}
+}
+
+marquee{
+    background:black;
+    color:lime;
+    padding:8px;
+    font-weight:bold;
+    border-bottom:4px dashed yellow;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+/* ====== HEADER ====== */
+.header{
+    margin-top:15px;
+    background:linear-gradient(to bottom,#0011ff,#00ccff);
+    border:6px ridge white;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 0 30px hotpink;
+}
+
+.logo{
+    font-size:55px;
+    color:yellow;
+    text-shadow:
+        3px 3px red,
+        6px 6px blue;
+    animation:shake 0.5s infinite alternate;
+}
+
+@keyframes shake{
+    from{transform:rotate(-1deg);}
+    to{transform:rotate(1deg);}
+}
+
+.subtitle{
+    color:white;
+    font-size:18px;
+}
+
+/* ====== LAYOUT ====== */
+.layout{
+    display:grid;
+    grid-template-columns:250px 1fr 250px;
+    gap:15px;
+    margin-top:15px;
+}
+
+/* ====== SIDEBARS ====== */
+.sidebar{
+    background:#111;
+    border:5px outset cyan;
+    color:white;
+    padding:10px;
+}
+
+.sidebar h2{
+    color:yellow;
+    text-align:center;
+    background:red;
+    padding:5px;
+}
+
+.sidebar button{
+    width:100%;
+    margin-top:8px;
+    padding:10px;
+    font-size:16px;
+    background:lime;
+    border:4px outset white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.sidebar button:hover{
+    background:yellow;
+    transform:scale(1.05);
+}
+
+/* ====== MAIN ====== */
+.main{
+    background:white;
+    border:8px double magenta;
+    padding:15px;
+    box-shadow:0 0 20px black;
+}
+
+.video{
+    background:black;
+    border:6px groove gray;
+    padding:10px;
+    position:relative;
+}
+
+.fake-video{
+    height:350px;
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #222,
+            #222 10px,
+            #333 10px,
+            #333 20px
+        );
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:40px;
+    animation:flash 1s infinite;
+}
+
+@keyframes flash{
+    0%{filter:hue-rotate(0deg);}
+    100%{filter:hue-rotate(360deg);}
+}
+
+.controls{
+    margin-top:10px;
+    display:flex;
+    gap:10px;
+}
+
+.controls button{
+    flex:1;
+    padding:15px;
+    font-size:20px;
+    background:orange;
+    border:5px outset white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.controls button:hover{
+    transform:rotate(-2deg) scale(1.1);
+}
+
+/* ====== COMMENTS ====== */
+.comments{
+    margin-top:20px;
+    background:#f0f0f0;
+    border:5px dotted hotpink;
+    padding:10px;
+}
+
+.comment{
+    background:white;
+    border-left:8px solid blue;
+    padding:10px;
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* ====== POPUPS ====== */
+.popup{
+    position:fixed;
+    width:250px;
+    background:yellow;
+    border:6px ridge red;
+    padding:10px;
+    z-index:999;
+    animation:spin 2s infinite linear;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.counter{
+    margin-top:15px;
+    background:black;
+    color:lime;
+    text-align:center;
+    padding:10px;
+    font-size:30px;
+    border:4px inset gray;
+}
+
+footer{
+    margin-top:30px;
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-top:6px groove cyan;
+}
+
+/* ====== RANDOM EFFECTS ====== */
+.rainbow{
+    animation:rainbow 2s infinite;
+}
+
+@keyframes rainbow{
+    0%{color:red;}
+    20%{color:orange;}
+    40%{color:yellow;}
+    60%{color:lime;}
+    80%{color:cyan;}
+    100%{color:magenta;}
+}
+
+.blink{
+    animation:blink 0.4s infinite;
+}
+
+@keyframes blink{
+    50%{opacity:0;}
+}
+
+.floating-gif{
+    position:fixed;
+    bottom:10px;
+    right:10px;
+    font-size:70px;
+    animation:float 2s infinite alternate;
+}
+
+@keyframes float{
+    from{transform:translateY(0);}
+    to{transform:translateY(-20px);}
+}
+</style>
+</head>
+
+<body>
+
+<marquee scrollamount="15">
+🔥 BIENVENIDO A ULTRAVIDEO2004 🔥 DESCARGA MÁS RAM GRATIS 🔥 TU PC TIENE 14 VIRUS 🔥
+</marquee>
+
+<div class="container">
+
+    <div class="header">
+        <div class="logo">ULTRAVIDEO2004</div>
+        <div class="subtitle">
+            La mejor página para ver videos en 144p REAL HD
+        </div>
+    </div>
+
+    <div class="layout">
+
+        <!-- LEFT -->
+        <div class="sidebar">
+            <h2>MENÚ</h2>
+
+            <button onclick="explode()">VER VIDEO</button>
+            <button onclick="virus()">DESCARGAR RAM</button>
+            <button onclick="dance()">MODO FIESTA</button>
+            <button onclick="freeze()">NO TOCAR</button>
+            <button onclick="alert('ERROR FATAL: TU HELADERA TIENE VIRUS')">
+                ESCANEAR PC
+            </button>
+
+            <div class="counter">
+                VISITAS:<br>
+                999999999
+            </div>
+        </div>
+
+        <!-- MAIN -->
+        <div class="main">
+
+            <h1 class="rainbow blink">
+                VIDEO RECOMENDADO: GATO BAILANDO TECHNO 10 HORAS
+            </h1>
+
+            <div class="video">
+
+                <div class="fake-video">
+                    ▶ VIDEO NO DISPONIBLE
+                </div>
+
+                <div class="controls">
+                    <button onclick="rickroll()">▶ PLAY</button>
+                    <button onclick="volumeChaos()">🔊 VOLUMEN</button>
+                    <button onclick="lag()">⚠ HD 240P</button>
+                </div>
+
+            </div>
+
+            <div class="comments">
+                <h2>COMENTARIOS REALES 100% NO BOTS</h2>
+
+                <div class="comment">
+                    <b>XxDarkDestroyer2007xX:</b>
+                    este video destruyó mi computadora 🔥🔥🔥
+                </div>
+
+                <div class="comment">
+                    <b>AbuelaGamer:</b>
+                    intenté hacer una receta y terminé minando bitcoin
+                </div>
+
+                <div class="comment">
+                    <b>ElPepeHD:</b>
+                    alguien sabe como apagar el sonido???
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="sidebar">
+            <h2>PUBLICIDAD</h2>
+
+            <img
+                src="https://media.tenor.com/2roX3uxz_68AAAAC/cat-space.gif"
+                width="100%"
+            >
+
+            <button onclick="window.open('https://www.google.com')">
+                GANASTE UN IPHONE!!!
+            </button>
+
+            <button onclick="manyPopups()">
+                CLICK PARA NO GANAR NADA
+            </button>
+
+            <button onclick="document.body.style.transform='rotate(180deg)'">
+                INVERTIR INTERNET
+            </button>
+
+            <button onclick="rainbowMode()">
+                ULTRA RGB MODE
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2004 ULTRAVIDEO CORPORATION LLC GAMING STUDIOS PRO MAX
+</footer>
+
+<div class="floating-gif">
+    🕺
+</div>
+
+<script>
+function explode(){
+    document.body.style.transition = "0.1s";
+    document.body.style.transform = "scale(1.02) rotate(1deg)";
+    setTimeout(()=>{
+        document.body.style.transform = "scale(1)";
+    },200);
+
+    alert("⚠ VIDEO BLOQUEADO EN TU PAÍS ⚠");
+}
+
+function virus(){
+    for(let i=0;i<5;i++){
+        window.open(
+            "about:blank",
+            "_blank",
+            "width=300,height=200"
+        );
+    }
+
+    alert("DESCARGANDO 14 TERABYTES DE RAM...");
+}
+
+function dance(){
+    document.body.style.animation =
+        "bgMove 0.2s infinite alternate";
+
+    document.body.style.transform =
+        "rotate(1deg)";
+}
+
+function freeze(){
+    while(true){
+        console.log("NO DEBERÍAS HABER TOCADO ESO");
+    }
+}
+
+function rickroll(){
+    alert("▶ CARGANDO VIDEO...");
+    setTimeout(()=>{
+        alert("ERROR: NECESITAS ADOBE FLASH PLAYER 2");
+    },1000);
+}
+
+function volumeChaos(){
+    document.body.style.filter =
+        "hue-rotate(" + Math.random()*360 + "deg)";
+}
+
+function lag(){
+    let x = 0;
+
+    const lagInterval = setInterval(()=>{
+        document.body.style.marginLeft =
+            (Math.random()*20) + "px";
+
+        x++;
+
+        if(x > 30){
+            clearInterval(lagInterval);
+            document.body.style.marginLeft = "0px";
+        }
+    },50);
+}
+
+function manyPopups(){
+
+    for(let i=0;i<10;i++){
+
+        let pop = document.createElement("div");
+        pop.className = "popup";
+
+        pop.style.top =
+            Math.random()*80 + "%";
+
+        pop.style.left =
+            Math.random()*80 + "%";
+
+        pop.innerHTML = `
+            <h2>⚠ ALERTA ⚠</h2>
+            <p>Tu mouse necesita actualización.</p>
+            <button onclick="this.parentElement.remove()">
+                OK
+            </button>
+        `;
+
+        document.body.appendChild(pop);
+    }
+}
+
+function rainbowMode(){
+    let deg = 0;
+
+    setInterval(()=>{
+        deg += 10;
+
+        document.body.style.filter =
+            "hue-rotate(" + deg + "deg)";
+    },50);
+}
+
+/* Mouse trail */
+document.addEventListener("mousemove",(e)=>{
+
+    let spark = document.createElement("div");
+
+    spark.innerHTML = "✨";
+
+    spark.style.position = "fixed";
+    spark.style.left = e.clientX + "px";
+    spark.style.top = e.clientY + "px";
+    spark.style.pointerEvents = "none";
+    spark.style.fontSize = "20px";
+
+    document.body.appendChild(spark);
+
+    setTimeout(()=>{
+        spark.remove();
+    },500);
+});
+</script>
+
+</body>
+</html>
